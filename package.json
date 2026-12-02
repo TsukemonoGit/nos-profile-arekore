@@ -6,22 +6,26 @@
   "scripts": {
     "start": "vite",
     "dev": "vite",
+    "check": "tsc --noEmit",
     "build": "vite build",
     "serve": "vite preview"
   },
   "license": "MIT",
   "devDependencies": {
-    "solid-devtools": "^0.34.2",
-    "typescript": "^5.8.3",
-    "vite": "^6.3.5",
-    "vite-plugin-solid": "^2.11.6"
+    "solid-devtools": "^0.34.5",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6",
+    "vite-plugin-solid": "^2.11.17"
   },
   "dependencies": {
-    "@konemono/nostr-login": "^1.15.7",
-    "@konemono/nostr-share-component": "^0.4.2",
+    "@konemono/nostr-login": "^1.16.1",
+    "@konemono/nostr-share-component": "^0.6.0",
     "nip07-awaiter": "^0.3.0",
-    "nostr-tools": "^2.15.0",
+    "nostr-tools": "^2.26.1",
     "solid-bootstrap": "^1.0.21",
-    "solid-js": "^1.9.7"
+    "solid-js": "^1.9.20"
+  },
+  "allowScripts": {
+    "esbuild@0.25.2": true
   }
 }
